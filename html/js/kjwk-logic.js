@@ -166,6 +166,7 @@ $(document).ready(function() {
 	setupOfflineSupport();
 	setupKanjiSuggestions();
 	setupRadicalBrowser();
+	setupStrokeOrderViewer();
 	$('#lookup_kanji').keydown(function(event) {
 		if (event.keyCode == 13) {
 			let suggestions = document.getElementById('search-suggestions');

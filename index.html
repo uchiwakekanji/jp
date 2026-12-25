@@ -104,7 +104,12 @@
             <span class="toggle-track" aria-hidden="true"></span><span>Romaji</span>
           </label>
         </div>
-        <div class="kanji-hero"><h3 id="kanji777" aria-live="polite"></h3></div>
+        <div class="kanji-hero">
+          <h3 id="kanji777" aria-live="polite"></h3>
+          <button id="stroke-order-open" class="stroke-order-open" type="button" onclick="openStrokeOrder()" aria-label="Open stroke order for the current kanji">
+            <span class="glyphicon glyphicon-pencil" aria-hidden="true"></span><span>Stroke order</span>
+          </button>
+        </div>
         <details id="dictionary-section" class="dictionary-links" open>
           <summary class="section-label">Open dictionary</summary>
           <div class="link-list">
@@ -140,6 +145,7 @@
             <div><dt>Stroke count</dt><dd id="source-strokes"></dd></div>
             <div><dt>Jōyō status</dt><dd id="source-jouyou"></dd></div>
             <div><dt>Composition</dt><dd id="source-composition"></dd></div>
+            <div><dt>Stroke diagram</dt><dd id="source-stroke-order"><a href="https://github.com/KanjiVG/kanjivg" target="_blank" rel="noopener noreferrer">KanjiVG · CC BY-SA 3.0</a></dd></div>
           </dl>
         </details>
         <section class="recent-section" aria-labelledby="recent-label">
@@ -162,9 +168,38 @@
         <p>This tool explores visual associations between kanji, including shared readings, related meanings, and variant radical forms.</p>
         <p>Unicode variant links include Japanese new/old forms, traditional and simplified forms, semantic variants, and Unicode variant forms.</p>
         <p>Radical assignments use Unicode Unihan <code>kRSUnicode</code>. Purple component links show recorded decomposition; green nodes show forms of the main kanji’s radical.</p>
+        <p>Use <strong>Stroke order</strong> in the kanji information panel to view or animate KanjiVG strokes. Stroke diagrams load from KanjiVG and need an internet connection.</p>
         <p>Unicode 18.0 Unihan data adds broad CJK coverage for readings, meanings, radicals, and stroke counts. A visual map appears when component data is available.</p>
       </div>
       <div class="modal-footer"><button type="button" class="btn btn-default" data-dismiss="modal">Close</button></div>
+    </div></div>
+  </div>
+
+  <div id="stroke-order-modal" class="modal fade stroke-order-modal" role="dialog" aria-modal="true" aria-labelledby="stroke-order-title">
+    <div class="modal-dialog" role="document"><div class="modal-content">
+      <div class="modal-header stroke-order-heading">
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close stroke order">&times;</button>
+        <div class="stroke-order-title-group">
+          <span class="eyebrow">WRITING GUIDE</span>
+          <h2 id="stroke-order-title" class="modal-title">Stroke order</h2>
+        </div>
+        <span id="stroke-order-character" class="stroke-order-character" aria-hidden="true"></span>
+      </div>
+      <div class="modal-body stroke-order-body">
+        <div class="stroke-order-controls" role="group" aria-label="Stroke diagram options">
+          <label><input id="stroke-order-numbers" type="checkbox" checked> Display stroke order</label>
+          <label><input id="stroke-order-radical" type="checkbox"> Show the radical</label>
+          <label><input id="stroke-order-components" type="checkbox"> Show component groups</label>
+          <label><input id="stroke-order-types" type="checkbox"> Show stroke types</label>
+        </div>
+        <div id="stroke-order-stage" class="stroke-order-stage" aria-label="Kanji stroke diagram"></div>
+        <div class="stroke-order-footer">
+          <p id="stroke-order-status" class="stroke-order-status" role="status" aria-live="polite">Select a kanji to load its stroke diagram.</p>
+          <button id="stroke-order-animate" class="stroke-order-action primary" type="button">
+            <span class="glyphicon glyphicon-play" aria-hidden="true"></span><span>Animate</span>
+          </button>
+        </div>
+      </div>
     </div></div>
   </div>
 
@@ -215,6 +250,7 @@
     </div></div>
   </div>
 
+  <script defer src="../jp/html/js/kjwk-stroke-order.js"></script>
   <script defer src="../jp/html/js/kjwk-logic.js"></script>
 </body>
 </html>

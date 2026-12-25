@@ -1,4 +1,4 @@
-const CACHE_NAME = 'uchiwake-kanji-v1';
+const CACHE_NAME = 'uchiwake-kanji-v2';
 const APP_ASSETS = [
   './',
   './index.html',
@@ -22,6 +22,7 @@ const APP_ASSETS = [
   './html/js/kjwk-patch.js',
   './html/js/kjwk-cjk-strokes.js',
   './html/js/common.js',
+  './html/js/kjwk-stroke-order.js',
   './html/js/kjwk-logic.js'
 ];
 
