@@ -11002,3 +11002,83 @@ if (typeof module !== 'undefined' && module.exports) {
 if (typeof globalThis !== 'undefined') {
   globalThis.kanji_parts = kanji_parts;
 }
+
+// Derived indexes built from the curated decomposition dictionary above.
+// The original kanji_parts mapping is kept unchanged for backward compatibility.
+(function (root) {
+  "use strict";
+
+  var directIndex = Object.create(null);
+  var recursiveIndex = Object.create(null);
+
+  Object.keys(kanji_parts).forEach(function (character) {
+    var parts = kanji_parts[character] || [];
+    parts.forEach(function (part) {
+      if (!directIndex[part]) directIndex[part] = [];
+      directIndex[part].push(character);
+    });
+  });
+
+  function flattenParts(character, stack) {
+    var parts = kanji_parts[character];
+    if (!parts || parts.length === 0) return [character];
+
+    stack = stack || [];
+    if (stack.indexOf(character) !== -1) return [character];
+
+    var nextStack = stack.concat(character);
+    var flattened = [];
+    parts.forEach(function (part) {
+      flattened = flattened.concat(flattenParts(part, nextStack));
+    });
+    return flattened;
+  }
+
+  function buildTree(character, stack) {
+    var parts = kanji_parts[character];
+    if (!parts || parts.length === 0) {
+      return { character: character, parts: [] };
+    }
+
+    stack = stack || [];
+    if (stack.indexOf(character) !== -1) {
+      return { character: character, parts: [], cycle: true };
+    }
+
+    var nextStack = stack.concat(character);
+    return {
+      character: character,
+      parts: parts.map(function (part) {
+        return buildTree(part, nextStack);
+      })
+    };
+  }
+
+  Object.keys(kanji_parts).forEach(function (character) {
+    var leaves = flattenParts(character, []);
+    leaves.forEach(function (leaf) {
+      if (!recursiveIndex[leaf]) recursiveIndex[leaf] = [];
+      if (recursiveIndex[leaf].indexOf(character) === -1) {
+        recursiveIndex[leaf].push(character);
+      }
+    });
+  });
+
+  var stats = {
+    sourceEntryCount: Object.keys(kanji_parts).length,
+    entriesWithParts: Object.keys(kanji_parts).filter(function (key) {
+      return kanji_parts[key].length > 0;
+    }).length,
+    terminalOrUnresolvedCount: Object.keys(kanji_parts).filter(function (key) {
+      return kanji_parts[key].length === 0;
+    }).length,
+    directComponentCount: Object.keys(directIndex).length,
+    recursiveTerminalCount: Object.keys(recursiveIndex).length
+  };
+
+  root.kanji_parts_direct_index = directIndex;
+  root.kanji_parts_recursive_index = recursiveIndex;
+  root.kanji_parts_flatten = flattenParts;
+  root.kanji_parts_tree = buildTree;
+  root.kanji_parts_stats = stats;
+})(typeof globalThis !== "undefined" ? globalThis : this);

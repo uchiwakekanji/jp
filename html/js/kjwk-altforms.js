@@ -33,3 +33,63 @@ var altforms = {
 		}
 	},		
 };
+
+/*
+ * Derived lookup helpers.
+ * The curated `altforms` data above remains unchanged.
+ * Reverse lookup is an index only; it does not assert that every relation
+ * is perfectly symmetric in meaning or usage.
+ */
+(function (root) {
+    var reverseIndex = Object.create(null);
+    var relationCount = 0;
+
+    Object.keys(altforms).forEach(function (character) {
+        var related = altforms[character] || {};
+        Object.keys(related).forEach(function (alternate) {
+            var entry = related[alternate] || {};
+            relationCount += 1;
+
+            if (!reverseIndex[alternate]) {
+                reverseIndex[alternate] = [];
+            }
+            reverseIndex[alternate].push({
+                character: character,
+                reason: entry.reason || ""
+            });
+        });
+    });
+
+    function getAltForms(character) {
+        var result = {
+            character: character,
+            direct: [],
+            reverse: []
+        };
+
+        var direct = altforms[character] || {};
+        Object.keys(direct).forEach(function (alternate) {
+            result.direct.push({
+                character: alternate,
+                reason: (direct[alternate] || {}).reason || ""
+            });
+        });
+
+        (reverseIndex[character] || []).forEach(function (item) {
+            result.reverse.push({
+                character: item.character,
+                reason: item.reason
+            });
+        });
+
+        return result;
+    }
+
+    root.altforms_reverse_index = reverseIndex;
+    root.getAltForms = getAltForms;
+    root.altforms_stats = {
+        sourceCharacterCount: Object.keys(altforms).length,
+        relationCount: relationCount,
+        reverseIndexedCharacterCount: Object.keys(reverseIndex).length
+    };
+})(typeof globalThis !== "undefined" ? globalThis : this);

@@ -13,22 +13,22 @@ var radical_list = [
 },
 {
 	"rad": ["一"],
-	"def": "one (いち ichi, 一)" 
+	"def": "one, horizontal stroke (いち ichi, 一)" 
 },
 {
 	"rad": ["丨"],
-	"def": "line, stick (ぼう bō, 棒)" 
+	"def": "vertical stroke (ぼう bō, 棒)" 
 },
 {
 	"rad": ["丶"],
 	"def": "dot (てん ten, 点)" 
 },
 {
-	"rad": ["丿", "乀", "⺄"],
-	"def": "bend, possessive particle no (の no, ノ)" 
+	"rad": ["丿", "ノ", "乀"],
+	"def": "diagonal sweeping stroke; no-shaped form (の no, ノ)" 
 },
 {
-	"rad": ["乙", "乚", "乛"],
+	"rad": ["乙", "乚", "⺄", "乛"],
 	"def": "second, latter (おつ otsu, 乙)" 
 },
 {
@@ -41,19 +41,19 @@ var radical_list = [
 },
 {
 	"rad": ["亠"],
-	"def": "pot lid (なべぶた nabebuta, 鍋蓋)" 
+	"def": "lid, top cover (なべぶた nabebuta, 鍋蓋)" 
 },
 {
-	"rad": ["人", "亻"],
-	"def": "human (ひと hito, 人)" 
+	"rad": ["人", "亻", "⺅", "𠆢"],
+	"def": "person; human (ひと hito, 人)" 
 },
 {
 	"rad": ["儿"],
-	"def": "legs, human underneath (にんにょう ninnyō, 人繞)" 
+	"def": "human legs; legs at the bottom of a character (ひとあし hitoashi; にんにょう ninnyō)" 
 },
 {
 	"rad": ["入"],
-	"def": "enter (いる iru, 入)" 
+	"def": "enter; entering (いる iru, 入)" 
 },
 {
 	"rad": ["八", "ハ"],
@@ -61,15 +61,15 @@ var radical_list = [
 },
 {
 	"rad": ["冂"],
-	"def": "inverted box, window frame (まきがまえ makigamae, 冏構)" 
+	"def": "down box; enclosure (けいがまえ keigamae; まきがまえ makigamae)" 
 },
 {
 	"rad": ["冖"],
-	"def": "cover, wa crown (わかんむり wakanmuri, ワ冠)" 
+	"def": "cover, crown (わかんむり wakanmuri, ワ冠)" 
 },
 {
 	"rad": ["冫"],
-	"def": "ice, 2-stroke water (にすい nisui, 二水)" 
+	"def": "ice; two-dot water (にすい nisui, 二水)" 
 },
 {
 	"rad": ["几"],
@@ -77,11 +77,11 @@ var radical_list = [
 },
 {
 	"rad": ["凵"],
-	"def": "container, inbox (うけばこ ukebako, 受け箱)" 
+	"def": "open container (うけばこ ukebako, 受け箱)" 
 },
 {
 	"rad": ["刀", "刂", "⺈"],
-	"def": "sword (かたな katana, 刀)" 
+	"def": "knife, sword, cutting (かたな katana, 刀)" 
 },
 {
 	"rad": ["力"],
@@ -89,15 +89,15 @@ var radical_list = [
 },
 {
 	"rad": ["勹"],
-	"def": "embrace, wrap frame (つつみがまえ tsutsumigamae, 包構)" 
+	"def": "wrap, embrace (つつみがまえ tsutsumigamae, 包構)" 
 },
 {
 	"rad": ["匕"],
-	"def": "spoon hi (さじのひ sajinohi, 匕のヒ)" 
+	"def": "spoon (さじのひ sajinohi)" 
 },
 {
 	"rad": ["匚"],
-	"def": "box frame (はこがまえ hakogamae, 匚構)" 
+	"def": "box enclosure (はこがまえ hakogamae, 匚構)" 
 },
 {
 	"rad": ["匸"],
@@ -109,11 +109,11 @@ var radical_list = [
 },
 {
 	"rad": ["卜", "⼘", "⺊"],
-	"def": "divination to (ぼくのと bokunoto, 卜のト)" 
+	"def": "divination; fortune-telling (ぼくのと bokunoto, 卜のト)" 
 },
 {
 	"rad": ["卩", "㔾"],
-	"def": "seal (ふしづくり fushidzukuri, 節旁)" 
+	"def": "seal; kneeling-person form (ふしづくり fushizukuri, 節旁)" 
 },
 {
 	"rad": ["厂"],
@@ -128,7 +128,7 @@ var radical_list = [
 	"def": "again, right hand (また mata)" 
 },
 {
-	"rad": ["口", "品"],
+	"rad": ["口"],
 	"def": "mouth, opening (くち kuchi)" 
 },
 {
@@ -145,11 +145,11 @@ var radical_list = [
 },
 {
 	"rad": ["夂"],
-	"def": "winter (ふゆがしら fuyugashira, 冬頭)" 
+	"def": "winter; winter head component (ふゆがしら fuyugashira, 冬頭)" 
 },
 {
 	"rad": ["夊"],
-	"def": "winter variant (すいにょう suinyou, 夊繞)" 
+	"def": "walking/footstep component (すいにょう suinyō, 夊繞)" 
 },
 {
 	"rad": ["夕"],
@@ -164,7 +164,7 @@ var radical_list = [
 	"def": "woman, female (おんな onna)" 
 },
 {
-	"rad": ["子", "孑"],
+	"rad": ["子"],
 	"def": "child, seed (こ ko)" 
 },
 {
@@ -180,8 +180,8 @@ var radical_list = [
 	"def": "small, insignificant (ちいさい chīsai, 小さい)" 
 },
 {
-	"rad": ["尢", "尤", "尣"],
-	"def": "lame (まげあし mageashi)" 
+	"rad": ["尢", "尣"],
+	"def": "crooked or lame leg (まげあし mageashi)" 
 },
 {
 	"rad": ["尸"],
@@ -189,7 +189,7 @@ var radical_list = [
 },
 {
 	"rad": ["屮"],
-	"def": "sprout (てつ tetsu)" 
+	"def": "sprout, shoot (てつ tetsu)" 
 },
 {
 	"rad": ["山"],
@@ -205,7 +205,7 @@ var radical_list = [
 },
 {
 	"rad": ["已", "己", "巳"],
-	"def": "oneself (おのれ onore)" 
+	"def": "self; oneself (おのれ onore)" 
 },
 {
 	"rad": ["巾"],
@@ -221,27 +221,27 @@ var radical_list = [
 },
 {
 	"rad": ["广"],
-	"def": "dotted cliff (まだれ madare, 麻垂)" 
+	"def": "dotted cliff; building with a roof-like form (まだれ madare, 麻垂)" 
 },
 {
 	"rad": ["廴"],
 	"def": "long stride (いんにょう innyō, 延繞)" 
 },
 {
-	"rad": ["廾", "廿"],
-	"def": "two hands, twenty (にじゅうあし nijūashi, 二十脚)" 
+	"rad": ["廾"],
+	"def": "two hands; twenty-shaped component (にじゅうあし nijūashi, 二十脚)" 
 },
 {
 	"rad": ["弋"],
-	"def": "ceremony, shoot, arrow (しきがまえ shikigamae, 式構)" 
+	"def": "ceremonial arrow/stake; component in 弋-shaped characters (しきがまえ shikigamae, 弋構)" 
 },
 {
 	"rad": ["弓"],
 	"def": "bow (ゆみ yumi)" 
 },
 {
-	"rad": ["彐", "彑"],
-	"def": "pig's head (けいがしら keigashira, 彑頭)" 
+	"rad": ["彐", "ヨ", "彑"],
+	"def": "pig head; snout-shaped component (けいがしら keigashira, 彑頭)" 
 },
 {
 	"rad": ["彡"],
@@ -249,11 +249,11 @@ var radical_list = [
 },
 {
 	"rad": ["彳"],
-	"def": "step (ぎょうにんべん gyouninben, 行人偏)" 
+	"def": "step, stride; movement (ぎょうにんべん gyōninben, 行人偏)" 
 },
 {
 	"rad": ["心", "忄", "⺗"],
-	"def": "heart (りっしんべん risshinben, 立心偏)" 
+	"def": "heart, mind (こころ kokoro; りっしんべん risshinben for 忄)" 
 },
 {
 	"rad": ["戈"],
@@ -261,19 +261,19 @@ var radical_list = [
 },
 {
 	"rad": ["戸", "戶", "户"],
-	"def": "door, house (とびらのと tobiranoto)" 
+	"def": "door, one-leaf door (と tobira; とだれ todare)" 
 },
 {
 	"rad": ["手", "扌", "龵"],
-	"def": "hand (て te)" 
+	"def": "hand (て te; てへん tehen for 扌)" 
 },
 {
 	"rad": ["支"],
-	"def": "branch (しにょう shinyō, 支繞)" 
+	"def": "branch; branch-shaped trailing component (しにょう shinyō)" 
 },
 {
 	"rad": ["攵", "攴"],
-	"def": "strike, whip (のぶん nobun, ノ文)" 
+	"def": "action, strike, tap (ぼくづくり bokuzukuri, 攵旁)" 
 },
 {
 	"rad": ["文"],
@@ -281,19 +281,19 @@ var radical_list = [
 },
 {
 	"rad": ["斗"],
-	"def": "dipper, measuring scoop (とます tomasu)" 
+	"def": "dipper; measuring ladle (とます tomasu)" 
 },
 {
 	"rad": ["斤"],
-	"def": "axe (おの ono, 斧)" 
+	"def": "axe (おの ono; おのづくり onozukuri)" 
 },
 {
 	"rad": ["方"],
 	"def": "way, square, raft (ほう hō)" 
 },
 {
-	"rad": ["无", "旡"],
-	"def": "have not (むにょう munyō)" 
+	"rad": ["无", "旡", "無"],
+	"def": "not; do not (むにょう munyō)" 
 },
 {
 	"rad": ["日"],
@@ -305,7 +305,7 @@ var radical_list = [
 },
 {
 	"rad": ["月", "⺝"],
-	"def": "moon, month; body, flesh (つき tsuki)" 
+	"def": "moon, month; flesh/body when used as a component (つき tsuki; にくづき nikuzuki for ⺼)" 
 },
 {
 	"rad": ["木"],
@@ -321,15 +321,15 @@ var radical_list = [
 },
 {
 	"rad": ["歹", "歺"],
-	"def": "death, decay (がつへん gatsuhen, 歹偏)" 
+	"def": "death, decay; skeletal remains (がつへん gatsuhen, 歹偏)" 
 },
 {
 	"rad": ["殳"],
-	"def": "weapon, lance (ほこつくり hokotsukuri)" 
+	"def": "weapon; strike with a tool (ほこづくり hokozukuri)" 
 },
 {
 	"rad": ["毋", "母", "⺟"],
-	"def": "do not; mother (なかれ-nakare; はは haha)" 
+	"def": "do not; prohibition (なかれ nakare)" 
 },
 {
 	"rad": ["比"],
@@ -345,7 +345,7 @@ var radical_list = [
 },
 {
 	"rad": ["气"],
-	"def": "steam, breath (きがまえ kigamae, 気構)" 
+	"def": "steam, vapour, breath (きがまえ kigamae, 气構)" 
 },
 {
 	"rad": ["水", "氵", "氺"],
@@ -369,7 +369,7 @@ var radical_list = [
 },
 {
 	"rad": ["爿", "丬"],
-	"def": "split wood (しょうへん shōhen, 爿偏)" 
+	"def": "split wood; bed-frame component (しょうへん shōhen, 爿偏)" 
 },
 {
 	"rad": ["片"],
@@ -389,11 +389,11 @@ var radical_list = [
 },
 {
 	"rad": ["玄"],
-	"def": "dark, profound (げん gen)" 
+	"def": "dark, mysterious, profound (げん gen)" 
 },
 {
 	"rad": ["王", "玉", "玊", "⺩"],
-	"def": "king; ball, jade (おう-ō; たま tama)" 
+	"def": "jade; jewel (たま tama; おうへん ōhen / たまへん tama-hen for 王-shaped form)" 
 },
 {
 	"rad": ["瓜"],
@@ -412,8 +412,8 @@ var radical_list = [
 	"def": "life (うまれる umareru)" 
 },
 {
-	"rad": ["用", "甩"],
-	"def": "use; (throw) (もちいる mochīru)" 
+	"rad": ["用"],
+	"def": "use; employ (もちいる mochiiru)" 
 },
 {
 	"rad": ["田"],
@@ -421,15 +421,15 @@ var radical_list = [
 },
 {
 	"rad": ["疋", "⺪"],
-	"def": "bolt of cloth (ひき hiki)" 
+	"def": "foot; bolt of cloth (ひき hiki)" 
 },
 {
 	"rad": ["疒"],
-	"def": "sickness (やまいだれ yamaidare, 病垂)" 
+	"def": "illness, sickness (やまいだれ yamaidare, 病垂)" 
 },
 {
 	"rad": ["癶"],
-	"def": "footsteps (はつがしら hatsugashira, 発頭)" 
+	"def": "footsteps; running legs (はつがしら hatsugashira, 発頭)" 
 },
 {
 	"rad": ["白"],
@@ -461,15 +461,15 @@ var radical_list = [
 },
 {
 	"rad": ["示", "礻"],
-	"def": "altar, display (しめす shimesu)" 
+	"def": "altar; spirit, ritual offering (しめす shimesu; しめすへん shimesuhen for 礻)" 
 },
 {
 	"rad": ["禸"],
-	"def": "track (ぐうのあし gūnoashi)" 
+	"def": "footprint, track (ぐうのあし gūnoashi)" 
 },
 {
 	"rad": ["禾"],
-	"def": "two-branch tree (のぎ nogi, ノ木)" 
+	"def": "grain plant; ear of grain (のぎ nogi, ノ木)" 
 },
 {
 	"rad": ["穴"],
@@ -497,7 +497,7 @@ var radical_list = [
 },
 {
 	"rad": ["罒", "网", "罓", "⺲" ,"⺳"],
-	"def": "net (あみがしら amigashira, 網頭)" 
+	"def": "net; net enclosure (あみがしら amigashira, 網頭)" 
 },
 {
 	"rad": ["羊", "⺶", "⺷"],
@@ -509,15 +509,15 @@ var radical_list = [
 },
 {
 	"rad": ["耂", "老", "⺹"],
-	"def": "old (ろう rō)" 
+	"def": "old; old person (おいおい oioi; おいかんむり oikanmuri)" 
 },
 {
 	"rad": ["而"],
-	"def": "rake, beard (しかして shikashite)" 
+	"def": "and; beard-shaped component (しかして shikashite)" 
 },
 {
 	"rad": ["耒"],
-	"def": "plow (らいすき raisuki)" 
+	"def": "plow; plowing tool (すきへん sukihen)" 
 },
 {
 	"rad": ["耳"],
@@ -525,11 +525,11 @@ var radical_list = [
 },
 {
 	"rad": ["聿", "肀", "⺻"],
-	"def": "brush (ふでづくり fudezukuri, 聿旁)" 
+	"def": "brush; writing brush (ふでづくり fudezukuri, 聿旁)" 
 },
 {
 	"rad": ["肉", "⺼", "月"],
-	"def": "meat (にく niku)" 
+	"def": "meat, flesh; body (にく niku; にくづき nikuzuki for ⺼)" 
 },
 {
 	"rad": ["臣"],
@@ -561,15 +561,15 @@ var radical_list = [
 },
 {
 	"rad": ["艮"],
-	"def": "stopping (うしとら ushitora, 丑寅)" 
+	"def": "stopping; northeast (うしとら ushitora, 丑寅)" 
 },
 {
 	"rad": ["色"],
 	"def": "colour, prettiness (いろ iro)" 
 },
 {
-	"rad": ["艹", "艸", "䒑"],
-	"def": "grass, vegetation (くさ kusa, 草)" 
+	"rad": ["艹", "艸", "⺾"],
+	"def": "grass, plants, vegetation (くさ kusa; くさかんむり kusakanmuri for 艹)" 
 },
 {
 	"rad": ["虍"],
@@ -585,11 +585,11 @@ var radical_list = [
 },
 {
 	"rad": ["行"],
-	"def": "go, do (ぎょう gyō)" 
+	"def": "go, move; street (ぎょう gyō; ぎょうがまえ gyōgamae)" 
 },
 {
 	"rad": ["衣", "衤"],
-	"def": "clothes (ころも koromo)" 
+	"def": "clothing, garment (ころも koromo; ころもへん koromohen for 衤)" 
 },
 {
 	"rad": ["西", "襾", "覀"],
@@ -605,7 +605,7 @@ var radical_list = [
 },
 {
 	"rad": ["言", "訁"],
-	"def": "speech (こと koto)" 
+	"def": "speech, words (こと koto; ごんべん gonben for 訁)" 
 },
 {
 	"rad": ["谷"],
@@ -621,7 +621,7 @@ var radical_list = [
 },
 {
 	"rad": ["豸"],
-	"def": "cat, badger (むじな mujina, 狢)" 
+	"def": "badger-like animal; wild animal (むじな mujina, 狢)" 
 },
 {
 	"rad": ["貝"],
@@ -653,23 +653,23 @@ var radical_list = [
 },
 {
 	"rad": ["辰"],
-	"def": "morning (しんのたつ shinnotatsu, 辰のたつ)" 
+	"def": "the fifth of the Earthly Branches; dragon-shaped sign (たつ tatsu)" 
 },
 {
-	"rad": ["⻌", "辵", "辶"],
-	"def": "walk (しんにゅう shinnyū, 之繞)" 
+	"rad": ["⻌", "辶", "⻍", "辵"],
+	"def": "walk, movement; road (しんにょう shinnyō / しんにゅう shinnyū, 辶)" 
 },
 {
-	"rad": ["邑", "⻏"],
-	"def": "town (阝 right) (むら mura)" 
+	"rad": ["邑", "⻏", "阝"],
+	"def": "town, village; settlement (おおざと ōzato / むら mura; right-side 阝)" 
 },
 {
 	"rad": ["酉"],
-	"def": "sake (rice-based alcoholic beverage) (とり tori)" 
+	"def": "wine jar; fermented drink (とり tori; ひよみのとり hiyominotori)" 
 },
 {
 	"rad": ["釆"],
-	"def": "divide, distinguish, choose (のごめ nogome, ノ米)" 
+	"def": "distinguish, divide; rice-selection component (のごめ nogome)" 
 },
 {
 	"rad": ["里"],
@@ -677,31 +677,31 @@ var radical_list = [
 },
 {
 	"rad": ["金", "釒"],
-	"def": "metal, gold (かね kane)" 
+	"def": "metal, gold (かね kane; かねへん kanehen for 釒)" 
 },
 {
 	"rad": ["長", "镸"],
-	"def": "long, grow; leader (ながい-nagai; ちょう chō)" 
+	"def": "long; leader (ながい nagai)" 
 },
 {
 	"rad": ["門"],
 	"def": "gate (もん mon)" 
 },
 {
-	"rad": ["阜", "⻖"],
-	"def": "mound, dam (阝 left) (ぎふのふ gifunofu, 岐阜の阜)" 
+	"rad": ["阜", "⻖", "阝"],
+	"def": "mound, hill; left-side 阝 (こざとへん kozato-hen)" 
 },
 {
 	"rad": ["隶"],
-	"def": "slave, capture (れいづくり reidzukuri, 隷旁)" 
+	"def": "to capture; slave (れいづくり reizukuri, 隷旁)" 
 },
 {
 	"rad": ["隹"],
-	"def": "old bird (ふるとり furutori, 古鳥)" 
+	"def": "short-tailed bird (ふるとり furutori, 古鳥)" 
 },
 {
 	"rad": ["雨", "⻗"],
-	"def": "rain (あめ ame)" 
+	"def": "rain (あめ ame; あめかんむり amekan-muri)" 
 },
 {
 	"rad": ["青", "靑"],
@@ -733,10 +733,10 @@ var radical_list = [
 },
 {
 	"rad": ["頁"],
-	"def": "big shell (おおがい ōgai, 大貝)" 
+	"def": "head; page (おおがい ōgai, 大貝)" 
 },
 {
-	"rad": ["風"],
+	"rad": ["風", "𠘨"],
 	"def": "wind (かぜ kaze)" 
 },
 {
@@ -745,7 +745,7 @@ var radical_list = [
 },
 {
 	"rad": ["食", "飠"],
-	"def": "eat, food (しょく shoku)" 
+	"def": "food, eating (しょく shoku; しょくへん shokuhen for 飠)" 
 },
 {
 	"rad": ["首"],
@@ -753,7 +753,7 @@ var radical_list = [
 },
 {
 	"rad": ["香"],
-	"def": "fragrant (においこう nioikō)" 
+	"def": "fragrance, scent (かおり kaori)" 
 },
 {
 	"rad": ["馬"],
@@ -777,11 +777,11 @@ var radical_list = [
 },
 {
 	"rad": ["鬯"],
-	"def": "herbs, sacrificial wine (ちょう chō)" 
+	"def": "fragrant millet wine used in rituals (ちょう chō)" 
 },
 {
 	"rad": ["鬲"],
-	"def": "tripod, cauldron (かなえ kanae)" 
+	"def": "cooking pot, cauldron (かなえ kanae)" 
 },
 {
 	"rad": ["鬼"],
@@ -797,7 +797,7 @@ var radical_list = [
 },
 {
 	"rad": ["鹵"],
-	"def": "salt (ろ ro)" 
+	"def": "salt; salt land (ろ ro)" 
 },
 {
 	"rad": ["鹿"],
@@ -825,11 +825,11 @@ var radical_list = [
 },
 {
 	"rad": ["黹"],
-	"def": "embroidery, needlework (ふつ futsu, 黻)" 
+	"def": "embroidery, needlework (ぬいとり nuitori)" 
 },
 {
 	"rad": ["黽"],
-	"def": "frog, amphibian (べん ben)" 
+	"def": "frog; amphibian (べん ben)" 
 },
 {
 	"rad": ["鼎"],
@@ -849,15 +849,15 @@ var radical_list = [
 },
 {
 	"rad": ["斉", "齊"],
-	"def": "even, uniformly (せい sei, 斉)" 
+	"def": "even, equal; arrange uniformly (せい sei)" 
 },
 {
 	"rad": ["歯", "齒"],
-	"def": "tooth, molar (は ha)" 
+	"def": "teeth (は ha)" 
 },
 {
 	"rad": ["竜", "龍"],
-	"def": "dragon (りゅう ryū)" 
+	"def": "dragon (りゅう ryū; たつ tatsu)" 
 },
 {
 	"rad": ["亀", "龜"],
@@ -865,6 +865,6 @@ var radical_list = [
 },
 {
 	"rad": ["龠"],
-	"def": "flute (やく yaku)" 
+	"def": "flute; panpipes (やく yaku)" 
 }
 ];
